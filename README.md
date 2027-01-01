@@ -38,7 +38,7 @@ A desktop workspace for software teams, built by seven of us. I made the GitHub 
 Rhodes, Wurlitzer, Clavinet, organs and more: 26 sounds to play from a MIDI keyboard on macOS and Windows.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/aliiiimc/Tomoyuki-Asakawa-"><img src="assets/projects/endless-tide.jpg" width="100%" alt="Endless Tide title screen, with a moonlit sea, a snowy volcano and pine trees" /></a>
+<a href="https://github.com/aliiiimc/Tomoyuki-Asakawa-Tribute"><img src="assets/projects/endless-tide.jpg" width="100%" alt="Endless Tide title screen, with a moonlit sea, a snowy volcano and pine trees" /></a>
 <br /><br />
 <b><a href="https://github.com/aliiiimc/Tomoyuki-Asakawa-">Endless Tide</a></b> · Three.js
 <br />
